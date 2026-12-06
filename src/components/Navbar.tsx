@@ -120,21 +120,24 @@ export const Navbar: React.FC<NavbarProps> = ({
             </ul>
           </nav>
 
-          {/* Right Actions: Language + CTA */}
-          <div className="hidden md:flex items-center space-x-5">
-            {/* Language Selector */}
+          {/* Right Actions: Single Language Switcher + Desktop CTA + Mobile Menu Toggle */}
+          <div className="flex items-center space-x-2 md:space-x-5">
+            {/* Single Language Selector (shared on desktop & mobile — no duplicate DOM nodes) */}
             <div className="relative">
               <button
                 type="button"
-                onClick={() => setLangMenuOpen(!langMenuOpen)}
+                onClick={() => {
+                  setLangMenuOpen(!langMenuOpen);
+                  setMobileMenuOpen(false);
+                }}
                 aria-label={seo.a11y.selectLanguage}
                 aria-expanded={langMenuOpen}
                 aria-haspopup="listbox"
-                className="min-h-[44px] flex items-center gap-1.5 text-xs uppercase tracking-wider text-zinc-200 hover:text-white font-medium px-3 py-2 rounded-md hover:bg-zinc-800/70 transition-colors"
+                className="min-w-[44px] min-h-[44px] flex items-center justify-center gap-1.5 text-xs uppercase tracking-wider text-zinc-100 md:text-zinc-200 hover:text-white font-semibold md:font-medium px-3 py-2 rounded-lg md:rounded-md bg-zinc-800/80 md:bg-transparent border border-zinc-700/60 md:border-transparent hover:bg-zinc-800/70 transition-colors"
               >
                 <Globe className="w-4 h-4 text-zinc-300" aria-hidden="true" />
                 <span>{currentLang.toUpperCase()}</span>
-                <ChevronDown className="w-3.5 h-3.5 text-zinc-300" aria-hidden="true" />
+                <ChevronDown className="hidden md:block w-3.5 h-3.5 text-zinc-300" aria-hidden="true" />
               </button>
 
               {langMenuOpen && (
@@ -148,71 +151,6 @@ export const Navbar: React.FC<NavbarProps> = ({
                     role="listbox"
                     aria-label={seo.a11y.selectLanguage}
                     className="absolute right-0 mt-2 w-48 bg-[#18181B] border border-zinc-700/80 rounded-lg shadow-2xl py-1 z-20"
-                  >
-                    {languages.map((l) => (
-                      <button
-                        key={l.code}
-                        type="button"
-                        role="option"
-                        aria-selected={currentLang === l.code}
-                        onClick={() => {
-                          onSelectLang(l.code);
-                          setLangMenuOpen(false);
-                        }}
-                        className={`w-full min-h-[40px] text-left px-4 py-2 text-xs transition-colors ${
-                          currentLang === l.code
-                            ? 'text-[#D4AF37] bg-[#D4AF37]/10 font-semibold'
-                            : 'text-zinc-200 hover:bg-zinc-800 hover:text-white'
-                        }`}
-                      >
-                        {l.label}
-                      </button>
-                    ))}
-                  </div>
-                </>
-              )}
-            </div>
-
-            {/* CTA Button */}
-            <button
-              type="button"
-              onClick={onOpenQuote}
-              className="min-h-[44px] flex items-center gap-2 bg-[#F59E0B] hover:bg-[#D97706] text-black font-semibold text-xs tracking-wider uppercase px-4 py-2.5 rounded shadow-lg shadow-amber-500/20 hover:shadow-amber-500/30 transition-all duration-200"
-            >
-              <span>{t.nav.requestQuote}</span>
-              <ArrowRight className="w-4 h-4" aria-hidden="true" />
-            </button>
-          </div>
-
-          {/* Mobile Menu Buttons */}
-          <div className="flex md:hidden items-center space-x-2">
-            <div className="relative">
-              <button
-                type="button"
-                onClick={() => {
-                  setLangMenuOpen(!langMenuOpen);
-                  setMobileMenuOpen(false);
-                }}
-                aria-label={seo.a11y.selectLanguage}
-                aria-expanded={langMenuOpen}
-                aria-haspopup="listbox"
-                className="min-w-[44px] min-h-[44px] flex items-center justify-center gap-1.5 text-xs text-zinc-100 font-semibold px-3 py-2 rounded-lg bg-zinc-800/80 border border-zinc-700/60"
-              >
-                <Globe className="w-4 h-4" aria-hidden="true" />
-                <span>{currentLang.toUpperCase()}</span>
-              </button>
-
-              {langMenuOpen && (
-                <>
-                  <div
-                    className="fixed inset-0 z-10"
-                    onClick={() => setLangMenuOpen(false)}
-                    aria-hidden="true"
-                  />
-                  <div
-                    role="listbox"
-                    aria-label={seo.a11y.selectLanguage}
-                    className="absolute right-0 mt-2 w-44 bg-[#18181B] border border-zinc-700/80 rounded-lg shadow-2xl py-1 z-20"
                   >
                     {languages.map((l) => (
                       <button
@@ -238,6 +176,17 @@ export const Navbar: React.FC<NavbarProps> = ({
               )}
             </div>
 
+            {/* Desktop CTA Button */}
+            <button
+              type="button"
+              onClick={onOpenQuote}
+              className="hidden md:flex min-h-[44px] items-center gap-2 bg-[#F59E0B] hover:bg-[#D97706] text-black font-semibold text-xs tracking-wider uppercase px-4 py-2.5 rounded shadow-lg shadow-amber-500/20 hover:shadow-amber-500/30 transition-all duration-200"
+            >
+              <span>{t.nav.requestQuote}</span>
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </button>
+
+            {/* Mobile Hamburger Button */}
             <button
               type="button"
               onClick={() => {
@@ -246,7 +195,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               }}
               aria-label={seo.a11y.toggleMenu}
               aria-expanded={mobileMenuOpen}
-              className="min-w-[44px] min-h-[44px] flex items-center justify-center text-zinc-100 hover:text-white p-2 rounded-lg hover:bg-zinc-800"
+              className="flex md:hidden min-w-[44px] min-h-[44px] items-center justify-center text-zinc-100 hover:text-white p-2 rounded-lg hover:bg-zinc-800"
             >
               {mobileMenuOpen ? (
                 <X className="w-6 h-6" aria-hidden="true" />

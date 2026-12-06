@@ -185,6 +185,12 @@ export const Calculator: React.FC<CalculatorProps> = ({ t, onOpenQuoteWithDetail
                   </button>
                 ))}
               </div>
+
+              {calc.areaClarification && (
+                <p className="mt-3 text-xs text-zinc-300 leading-relaxed">
+                  {calc.areaClarification}
+                </p>
+              )}
             </div>
 
             {/* Step 3: Options */}

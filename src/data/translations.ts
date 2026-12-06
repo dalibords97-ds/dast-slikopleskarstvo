@@ -43,6 +43,7 @@ export interface Translation {
     servicePrenova: string;
     servicePrenovaSub: string;
     step2Title: string;
+    areaClarification?: string;
     presets: {
       studio: string;
       twoRoom: string;
@@ -129,7 +130,7 @@ export const translations: Record<string, Translation> = {
       titlePart2: 'slikopleskarstvo',
       titlePart3: 'za vaš dom',
       subtitle:
-        'Specializirani za kitanje, glajenje in barvanje z airless črpalkami za brezhibne površine brez črt.',
+        'Specializirani za kitanje, glajenje Q1–Q4, Knauf in airless barvanje za stanovanja, hiše ter poslovne prostore.',
       ctaPrimary: 'Zahtevajte brezplačen ogled in ponudbo',
       ctaSecondary: 'Naše storitve',
       cleanliness: '100% Čistoča na gradbišču',
@@ -167,14 +168,14 @@ export const translations: Record<string, Translation> = {
         },
         {
           number: '03',
-          title: 'Zaščita in prenova',
+          title: 'Sanacija, zaščita in zaključna dela',
           description:
-            'Celovita zaščita tal, oken, pohištva in vtičnic pred začetkom kakršnegakoli dela.',
+            'Strokovna sanacija vlage in plesni, suhomontažna dela (Knauf) ter celovita zaščita prostorov za stanovanja, hiše in poslovne objekte.',
           image: '/images/service-prenova.jpg',
           features: [
-            'Zaščitne folije visoke gostote',
-            'Natančno lepljenje robov in zaščitni trakovi',
-            'Okolje ostane popolnoma čisto po zaključku',
+            'Sanacija vlage, plesni in poškodovanih podlag',
+            'Suhomontažna dela (Knauf) in popravila sten',
+            'Popolna zaščita tal in pohištva ter čista predaja',
           ],
         },
       ],
@@ -190,7 +191,9 @@ export const translations: Record<string, Translation> = {
       serviceKitanjeSub: 'Glajenje Q3/Q4 + brezprašno brušenje',
       servicePrenova: 'Celovita prenova',
       servicePrenovaSub: 'Sanacija razpok, mreženje in finiš',
-      step2Title: '2. Približna površina sten / tal',
+      step2Title: '2. Približna površina sten in stropov (m²)',
+      areaClarification:
+        'Opomba: Kvadratura predstavlja skupno površino sten in stropov za obdelavo (običajno ~2,5–3× tlorisna površina prostora).',
       presets: {
         studio: 'Garsonjera (40 m²)',
         twoRoom: '2-sobno (90 m²)',
@@ -293,7 +296,7 @@ export const translations: Record<string, Translation> = {
       requestInspection: 'Zahtevajte brezplačen ogled',
       whatsapp: 'WhatsApp',
       bannerBadge: 'DAST',
-      bannerTitle: 'Radovi koji ostavljaju utisak.',
+      bannerTitle: 'Dela, ki pustijo vtis.',
       modalTitle: 'Zahtevajte brezplačen ogled in ponudbo',
       modalSubtitle:
         'Izpolnite spodnji obrazec ali nas pokličite. Z veseljem se vam oglasimo v najkrajšem možnem času.',
@@ -368,14 +371,14 @@ export const translations: Record<string, Translation> = {
         },
         {
           number: '03',
-          title: 'Zaštita i celovita renovacija',
+          title: 'Sanacija, zaštita i završni radovi',
           description:
-            'Kompletna zaštita podova, prozora i nameštaja pre početka rada i profesionalna adaptacija prostora.',
+            'Stručna sanacija vlage i buđi, suvomontažni radovi (Knauf) i kompletna zaštita prostora za stanove, kuće i poslovne objekte.',
           image: '/images/service-prenova.jpg',
           features: [
-            'Zaštitne folije visoke gustine i precizno lepljenje',
-            'Temeljna sanacija i priprema podloga za obradu',
-            'Prostor ostaje potpuno čist nakon završetka radova',
+            'Sanacija vlage, buđi i oštećenih podloga',
+            'Suvomontažni radovi (Knauf) i popravke zidova',
+            'Potpuna zaštita podova i nameštaja uz čistu predaju',
           ],
         },
       ],
@@ -391,7 +394,9 @@ export const translations: Record<string, Translation> = {
       serviceKitanjeSub: 'Fino ravnanje Q3/Q4 + brušenje bez prašine',
       servicePrenova: 'Kompletna adaptacija',
       servicePrenovaSub: 'Sanacija pukotina, mrežica i završni sloj',
-      step2Title: '2. Približna površina zidova / plafona',
+      step2Title: '2. Približna površina zidova i plafona (m²)',
+      areaClarification:
+        'Napomena: Kvadratura predstavlja ukupnu površinu zidova i plafona za obradu (obično ~2,5–3× podna površina prostora).',
       presets: {
         studio: 'Garsonjera (40 m²)',
         twoRoom: '2-sobni stan (90 m²)',
@@ -569,14 +574,14 @@ export const translations: Record<string, Translation> = {
         },
         {
           number: '03',
-          title: 'Protection & renovation',
+          title: 'Remediation, Protection & Finishing',
           description:
-            'Complete masking of flooring, joinery, and fixtures before any work starts.',
+            'Professional moisture and mold remediation, Knauf drywall works, and complete masking for homes, apartments, and commercial properties.',
           image: '/images/service-prenova.jpg',
           features: [
-            'High-density protective films',
-            'Precision laser-straight masking',
-            'Immaculately clean space upon completion',
+            'Moisture, mold, and damaged substrate remediation',
+            'Knauf drywall installation and wall repairs',
+            'Full floor & furniture protection with spotless handover',
           ],
         },
       ],
@@ -592,7 +597,9 @@ export const translations: Record<string, Translation> = {
       serviceKitanjeSub: 'Q3/Q4 plaster smoothing + dust-free sanding',
       servicePrenova: 'Complete Renovation',
       servicePrenovaSub: 'Crack remediation, mesh reinforcement & finish',
-      step2Title: '2. Approximate wall / ceiling area',
+      step2Title: '2. Approximate wall & ceiling area (m²)',
+      areaClarification:
+        'Note: Area refers to the total wall and ceiling surface to be treated (typically ~2.5–3× floor area).',
       presets: {
         studio: 'Studio (40 m²)',
         twoRoom: '2-Room (90 m²)',
@@ -770,14 +777,14 @@ export const translations: Record<string, Translation> = {
         },
         {
           number: '03',
-          title: 'Schutz & Renovierung',
+          title: 'Sanierung, Schutz & Ausbauarbeiten',
           description:
-            'Vollständige Abdeckung und Schutz aller Böden, Fenster und Möbel.',
+            'Fachgerechte Feuchtigkeits- und Schimmelsanierung, Knauf-Trockenbau sowie vollständiger Raumschutz für Wohn- und Gewerbeobjekte.',
           image: '/images/service-prenova.jpg',
           features: [
-            'Robuste Schutzfolien & Vliese',
-            'Präzise Abklebearbeiten',
-            'Sauberer Zustand nach Fertigstellung',
+            'Feuchtigkeits-, Schimmel- und Untergrundsanierung',
+            'Knauf-Trockenbau und präzise Wandreparaturen',
+            'Vollständige Abdeckung & makellos saubere Übergabe',
           ],
         },
       ],
@@ -793,7 +800,9 @@ export const translations: Record<string, Translation> = {
       serviceKitanjeSub: 'Q3/Q4 Glätten + staubfreies Schleifen',
       servicePrenova: 'Komplettrenovierung',
       servicePrenovaSub: 'Risssanierung, Gewebearmierung & Finish',
-      step2Title: '2. Ungefähre Wand- und Deckenfläche',
+      step2Title: '2. Ungefähre Wand- und Deckenfläche (m²)',
+      areaClarification:
+        'Hinweis: Die Quadratmeterzahl bezieht sich auf die gesamte Wand- und Deckenfläche (in der Regel ca. 2,5–3× Bodenfläche).',
       presets: {
         studio: 'Studio (40 m²)',
         twoRoom: '2-Zimmer (90 m²)',
@@ -971,14 +980,14 @@ export const translations: Record<string, Translation> = {
         },
         {
           number: '03',
-          title: 'Protezione e ristrutturazione',
+          title: 'Risanamento, protezione e finiture',
           description:
-            'Protezione completa di pavimenti, infissi e arredi prima di ogni intervento.',
+            'Risanamento professionale di umidità e muffa, opere in cartongesso (Knauf) e protezione completa per abitazioni e spazi commerciali.',
           image: '/images/service-prenova.jpg',
           features: [
-            'Film protettivi ad alta densità',
-            'Nastri di precisione per bordi netti',
-            'Ambienti puliti a fine lavoro',
+            'Risanamento di umidità, muffa e supporti danneggiati',
+            'Opere in cartongesso (Knauf) e ripristino pareti',
+            'Protezione integrale di pavimenti e arredi con consegna pulita',
           ],
         },
       ],
@@ -994,7 +1003,9 @@ export const translations: Record<string, Translation> = {
       serviceKitanjeSub: 'Rasatura Q3/Q4 + levigatura aspirata',
       servicePrenova: 'Ristrutturazione completa',
       servicePrenovaSub: 'Risanamento crepe, rete e finitura',
-      step2Title: '2. Superficie approssimativa pareti / soffitti',
+      step2Title: '2. Superficie approssimativa pareti e soffitti (m²)',
+      areaClarification:
+        'Nota: La metratura indica la superficie totale di pareti e soffitti da trattare (in genere ~2,5–3× la superficie calpestabile).',
       presets: {
         studio: 'Monolocale (40 m²)',
         twoRoom: 'Bilocale (90 m²)',
