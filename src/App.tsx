@@ -1,14 +1,7 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, lazy, Suspense } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { Services } from './components/Services';
-import { Calculator } from './components/Calculator';
-import { WhyChooseUs } from './components/WhyChooseUs';
-import { FAQ } from './components/FAQ';
-import { ContactSection } from './components/ContactSection';
-import { Footer } from './components/Footer';
-import { QuoteModal } from './components/QuoteModal';
-import { LegalPage } from './components/LegalPage';
 import { translations } from './data/translations';
 import {
   legalTranslations,
@@ -17,6 +10,31 @@ import {
 } from './data/legalTranslations';
 import { seoTranslations } from './data/seoTranslations';
 import { Phone, MessageSquare } from 'lucide-react';
+
+// Code-split below-the-fold and non-initial components for faster mobile FCP & Speed Index
+const Calculator = lazy(() =>
+  import('./components/Calculator').then((m) => ({ default: m.Calculator }))
+);
+const WhyChooseUs = lazy(() =>
+  import('./components/WhyChooseUs').then((m) => ({ default: m.WhyChooseUs }))
+);
+const FAQ = lazy(() =>
+  import('./components/FAQ').then((m) => ({ default: m.FAQ }))
+);
+const ContactSection = lazy(() =>
+  import('./components/ContactSection').then((m) => ({
+    default: m.ContactSection,
+  }))
+);
+const Footer = lazy(() =>
+  import('./components/Footer').then((m) => ({ default: m.Footer }))
+);
+const QuoteModal = lazy(() =>
+  import('./components/QuoteModal').then((m) => ({ default: m.QuoteModal }))
+);
+const LegalPage = lazy(() =>
+  import('./components/LegalPage').then((m) => ({ default: m.LegalPage }))
+);
 
 const LEGAL_ROUTES: LegalPageSlug[] = [
   '/impressum',
@@ -189,42 +207,56 @@ export default function App() {
       {/* Main Content or Dedicated Legal Page */}
       <main>
         {activeLegalSlug ? (
-          <LegalPage
-            slug={activeLegalSlug}
-            legal={legal}
-            onNavigate={navigate}
-          />
+          <Suspense
+            fallback={
+              <div className="min-h-screen bg-[#0A0A0A]" aria-busy="true" />
+            }
+          >
+            <LegalPage
+              slug={activeLegalSlug}
+              legal={legal}
+              onNavigate={navigate}
+            />
+          </Suspense>
         ) : (
           <>
             <Hero t={t} seo={seo} onOpenQuote={() => handleOpenQuote()} />
             <Services t={t} seo={seo} onOpenQuote={() => handleOpenQuote()} />
-            <Calculator t={t} onOpenQuoteWithDetails={handleOpenQuote} />
-            <WhyChooseUs t={t} />
-            <FAQ t={t} onOpenQuote={() => handleOpenQuote()} />
-            <ContactSection
-              t={t}
-              seo={seo}
-              legal={legal}
-              onNavigate={navigate}
-              onOpenQuote={() => handleOpenQuote()}
-            />
+            <Suspense fallback={<div className="min-h-[400px] bg-[#141418]" />}>
+              <Calculator t={t} onOpenQuoteWithDetails={handleOpenQuote} />
+              <WhyChooseUs t={t} />
+              <FAQ t={t} onOpenQuote={() => handleOpenQuote()} />
+              <ContactSection
+                t={t}
+                seo={seo}
+                legal={legal}
+                onNavigate={navigate}
+                onOpenQuote={() => handleOpenQuote()}
+              />
+            </Suspense>
           </>
         )}
       </main>
 
       {/* Footer */}
-      <Footer t={t} legal={legal} seo={seo} onNavigate={navigate} />
+      <Suspense fallback={<div className="min-h-[240px] bg-[#0A0A0A]" />}>
+        <Footer t={t} legal={legal} seo={seo} onNavigate={navigate} />
+      </Suspense>
 
       {/* Interactive Quote / Inspection Modal */}
-      <QuoteModal
-        isOpen={isQuoteModalOpen}
-        onClose={() => setIsQuoteModalOpen(false)}
-        t={t}
-        legal={legal}
-        seo={seo}
-        onNavigate={navigate}
-        initialValues={quoteInitialValues}
-      />
+      {isQuoteModalOpen && (
+        <Suspense fallback={null}>
+          <QuoteModal
+            isOpen={isQuoteModalOpen}
+            onClose={() => setIsQuoteModalOpen(false)}
+            t={t}
+            legal={legal}
+            seo={seo}
+            onNavigate={navigate}
+            initialValues={quoteInitialValues}
+          />
+        </Suspense>
+      )}
 
       {/* Mobile Floating Quick Action Bar */}
       <div className="fixed bottom-4 right-4 z-40 flex flex-col gap-3 sm:hidden">
