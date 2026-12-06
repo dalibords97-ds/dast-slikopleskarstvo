@@ -9,7 +9,7 @@
 - **Registration Number (Matična št.)**: 9919937000
 - **Tax Number (Davčna št.)**: 27431673 (non-VAT registered)
 - **Registry**: AJPES (Slovenian Business Register)
-- **Website**: https://dast-finish.com
+- **Website**: https://www.dast-finish.com
 - **Email**: info@dast-finish.com
 - **Phone / WhatsApp**: +386 69 950 491
 - **Working Hours**: Monday–Saturday, 07:00–19:00
@@ -30,8 +30,8 @@
 - Additional: Serbian (`sr`), English (`en`), German (`de`), Italian (`it`)
 
 ## Key Pages
-- [Home & Cost Calculator](https://dast-finish.com/): Overview of services, interactive m² price estimator, FAQ, and inquiry form.
-- [Impressum (Podatki o ponudniku)](https://dast-finish.com/impressum): Official company and registration details.
-- [Terms & Conditions (Splošni pogoji poslovanja)](https://dast-finish.com/splosni-pogoji): General terms, Q1–Q4 workmanship standards, and limitation of liability.
-- [Privacy Policy (Politika zasebnosti)](https://dast-finish.com/politika-zasebnosti): GDPR and ZVOP-2 personal data protection notice.
-- [Sitemap](https://dast-finish.com/sitemap.xml): XML sitemap of all canonical pages.
+- [Home & Cost Calculator](https://www.dast-finish.com/): Overview of services, interactive m² price estimator, FAQ, and inquiry form.
+- [Impressum (Podatki o ponudniku)](https://www.dast-finish.com/impressum): Official company and registration details.
+- [Terms & Conditions (Splošni pogoji poslovanja)](https://www.dast-finish.com/splosni-pogoji): General terms, Q1–Q4 workmanship standards, and limitation of liability.
+- [Privacy Policy (Politika zasebnosti)](https://www.dast-finish.com/politika-zasebnosti): GDPR and ZVOP-2 personal data protection notice.
+- [Sitemap](https://www.dast-finish.com/sitemap.xml): XML sitemap of all canonical pages.

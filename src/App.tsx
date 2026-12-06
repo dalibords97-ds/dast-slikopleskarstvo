@@ -42,7 +42,7 @@ const LEGAL_ROUTES: LegalPageSlug[] = [
   '/politika-zasebnosti',
 ];
 
-const SITE_ORIGIN = 'https://dast-finish.com';
+const SITE_ORIGIN = 'https://www.dast-finish.com';
 
 const DEFAULT_SEO_TITLE =
   'DAST — Slikopleskarstvo, Kitanje Q1–Q4 & Zaključna gradbena dela | Goriška, Koper, Ljubljana';

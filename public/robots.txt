@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dast-finish.com/sitemap.xml
+Sitemap: https://www.dast-finish.com/sitemap.xml
