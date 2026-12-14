@@ -282,39 +282,21 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
             </div>
           </div>
 
-          {/* Right Column: Visual Showcase Banner Card */}
+          {/* Right Column: Visual Showcase Banner Card (Clean image without overlay text) */}
           <div className="lg:col-span-6 space-y-4">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-zinc-800 group h-[420px] sm:h-[480px]">
+            <h2 id="contact-heading" className="sr-only">
+              {t.nav.contact}
+            </h2>
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-zinc-800 bg-[#18181B] group">
               <img
-                src="/images/showcase-luxury-interior.webp"
+                src="/images/showcase-brez-prahu.webp"
                 alt={seo.imageAlts.showcase}
-                width={1000}
-                height={750}
+                width={1024}
+                height={576}
                 loading="lazy"
                 decoding="async"
-                className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-90"
+                className="w-full h-auto block object-contain group-hover:scale-[1.02] transition-transform duration-700"
               />
-              {/* Dark subtle overlay for contrast */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/45 to-transparent" />
-
-              {/* Text & Logo Overlay */}
-              <div className="absolute bottom-6 left-6 right-6 flex flex-col items-start">
-                <img
-                  src="/images/dast-logo-transparent.webp"
-                  alt={seo.imageAlts.logo}
-                  width={420}
-                  height={295}
-                  loading="lazy"
-                  decoding="async"
-                  className="h-11 sm:h-13 w-auto object-contain mb-3 filter drop-shadow-[0_4px_14px_rgba(0,0,0,0.9)]"
-                />
-                <h2
-                  id="contact-heading"
-                  className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug drop-shadow-md"
-                >
-                  {t.contact.bannerTitle}
-                </h2>
-              </div>
             </div>
 
             <button
