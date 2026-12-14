@@ -30,7 +30,9 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
-  const [service, setService] = useState(initialValues?.service || 'Airless barvanje');
+  const [service, setService] = useState(
+    initialValues?.service || seo.form.serviceOptions.airless
+  );
   const [area, setArea] = useState(initialValues?.area ? String(initialValues.area) : '');
   const [location, setLocation] = useState('');
   const [notes, setNotes] = useState(initialValues?.notes || '');
