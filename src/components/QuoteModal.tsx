@@ -135,7 +135,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                   className="min-h-[44px] flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-3 px-6 rounded-lg text-sm transition-colors"
                 >
                   <MessageSquare className="w-4 h-4 fill-current" aria-hidden="true" />
-                  <span>Pošlji še sporočilo na WhatsApp</span>
+                  <span>Pošljite še sporočilo na WhatsApp</span>
                 </button>
                 <button
                   type="button"
@@ -327,7 +327,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                   className="w-full min-h-[48px] flex items-center justify-center gap-2 border border-emerald-500/80 bg-emerald-950/30 hover:bg-emerald-900/40 text-emerald-300 font-semibold py-3 px-6 rounded-lg text-sm transition-all duration-200"
                 >
                   <MessageSquare className="w-4 h-4 fill-current" aria-hidden="true" />
-                  <span>Pošlji neposredno na WhatsApp</span>
+                  <span>Pošljite neposredno na WhatsApp</span>
                 </button>
               </div>
             </form>

@@ -133,7 +133,7 @@ export const translations: Record<string, Translation> = {
         'Specializirani za kitanje, glajenje Q1–Q4, Knauf in airless barvanje za stanovanja, hiše ter poslovne prostore.',
       ctaPrimary: 'Zahtevajte brezplačen ogled in ponudbo',
       ctaSecondary: 'Naše storitve',
-      cleanliness: '100% Čistoča na gradbišču',
+      cleanliness: '100 % čistoča na gradbišču',
       precision: 'Natančna izvedba',
       deadlines: 'Upoštevanje rokov',
     },
@@ -145,7 +145,7 @@ export const translations: Record<string, Translation> = {
           number: '01',
           title: 'Kitanje in glajenje',
           description:
-            'Profesionalno kitanje in glajenje sten za brezhibno, ravno površino pripravljeno za barvanje.',
+            'Profesionalno kitanje in glajenje sten za brezhibno, ravno površino, pripravljeno za barvanje.',
           image: '/images/service-kitanje.jpg',
           features: [
             'Glajenje po standardih Q1 do Q4',
@@ -200,30 +200,30 @@ export const translations: Record<string, Translation> = {
         threeRoom: '3-sobno (150 m²)',
         house: 'Hiša (250 m²)',
       },
-      highCeilingsLabel: 'Objekt ima visoke strope nad 2.80 m (+15% zaradi odrov / posebnega dostopa)',
+      highCeilingsLabel: 'Objekt ima visoke strope nad 2,80 m (+15 % zaradi odrov / posebnega dostopa)',
       estimateTitle: 'Ocena investicije',
       estimateBadge: 'Informativno',
       estimateNote: '*Okviren znesek z vključenim delom in osnovnim materialom.',
       durationLabel: 'Predviden čas izvedbe:',
       daysOne: 'delovni dan',
-      daysTwo: 'delovna dni',
+      daysTwo: 'delovna dneva',
       daysMany: 'delovnih dni',
       includedTitle: 'Vedno vključeno:',
       includedItems: [
-        '100% zaščita oken, vrat in tal s folijami',
+        '100 % zaščita oken, vrat in tal s folijami',
         'Brezprašno strojno brušenje z odsesavanjem',
         'Vrhunske, visoko pokrivne pralne barve',
         'Temeljito čiščenje delovišča po zaključku',
       ],
       ctaInspection: 'Naročite brezplačen ogled',
-      ctaWhatsapp: 'Pošlji ta izračun na WhatsApp',
+      ctaWhatsapp: 'Pošljite ta izračun na WhatsApp',
     },
     difference: {
-      tag: 'DAST DIFFERENCE',
+      tag: 'DAST RAZLIKA',
       titlePart1: 'Zakaj izbrati nas? Ker sten ne prebarvamo — ',
       titleHighlight: 'jih izpopolnimo.',
       subtitle:
-        'Vsak projekt obravnavamo kot svoj. Od priprave podlage do končnega nanosa delimo natančnost, čistočo in spoštovanje dogovorjenih rokov.',
+        'Vsak projekt obravnavamo kot svoj. Od priprave podlage do končnega nanosa zagotavljamo natančnost, čistočo in spoštovanje dogovorjenih rokov.',
       cards: [
         {
           number: '01',
@@ -236,7 +236,7 @@ export const translations: Record<string, Translation> = {
           number: '02',
           title: 'Brezprašno delo',
           description:
-            'Brezprašno brušenje in airless aplikacija za čisto okolje med in po delu.',
+            'Brezprašno brušenje in airless nanos za čisto okolje med delom in po njem.',
           icon: 'wind',
         },
         {
@@ -261,24 +261,24 @@ export const translations: Record<string, Translation> = {
       subtitle: 'Zbrali smo odgovore na najpogostejša vprašanja naših strank glede izvedbe, rokov, čistoče in cen.',
       items: [
         {
-          q: 'Kakšna je prednost Airless tehnologije v primerjavi s klasičnim valjčkom?',
-          a: 'Airless sistem razprši barvo pod visokim pritiskom brez zračnega toka, kar ustvari popolnoma gladek, homogen mikro-sloj. Na steni ni nobenih sledi valjčka, črt, pikic ali neenakomernih debelin. Hkrati je nanos znatno hitrejši, barva pa bolj odporna na pranje in obrabo.',
+          q: 'Kakšna je prednost airless tehnologije v primerjavi s klasičnim valjčkom?',
+          a: 'Airless sistem razprši barvo pod visokim tlakom brez zračnega toka, kar ustvari popolnoma gladek, homogen mikrosloj. Na steni ni nobenih sledi valjčka, črt, pikic ali neenakomernih debelin. Hkrati je nanos znatno hitrejši, barva pa bolj odporna proti pranju in obrabi.',
         },
         {
           q: 'Ali moramo sami zaščititi pohištvo, okna in tla pred vašim prihodom?',
-          a: 'Ne, celovita in strokovna zaščita prostora je del naše storitve. Z visokokakovostnimi debelimi folijami, filcem in namenskim trakom natančno zaščitimo vsa tla, okna, vrata, podboje, vtičnice in pohištvo. Po zaključku del vse zaščitne materiale varno odstranimo in prostor posesamo ter očistimo.',
+          a: 'Ne, celovita in strokovna zaščita prostora je del naše storitve. Z visokokakovostnimi debelimi folijami, filcem in namenskim trakom natančno zaščitimo vsa tla, okna, vrata, podboje, vtičnice in pohištvo. Po zaključku del vse zaščitne materiale varno odstranimo ter prostor posesamo in očistimo.',
         },
         {
           q: 'Koliko prahu nastane med kitanjem in brušenjem sten?',
-          a: 'Pri delu uporabljamo profesionalne brusilne stroje (t.i. žirafe) z neposrednim priklopom na zmogljive industrijske sesalce z avtomatskim otresanjem in HEPA filtracijo. To pomeni, da se več kot 95 % prahu posesa neposredno ob viru brušenja, zato je bivanje v objektu neprimerljivo čistejše.',
+          a: 'Pri delu uporabljamo profesionalne brusilne stroje (t. i. žirafe) z neposrednim priklopom na zmogljive industrijske sesalnike z avtomatskim otresanjem in HEPA filtracijo. To pomeni, da se več kot 95 % prahu posesa neposredno ob viru brušenja, zato je bivanje v objektu neprimerljivo čistejše.',
         },
         {
           q: 'Koliko časa traja povprečen projekt (npr. stanovanje 80–100 m²)?',
-          a: 'Za samo osvežitev z Airless barvanjem povprečno stanovanje običajno zaključimo v 1 do 2 delovnih dneh. Če projekt vključuje celovito kitanje in glajenje (več nanosov izravnalne mase, sušenje, strojno brušenje in nato barvanje), pa postopek običajno traja od 3 do 5 delovnih dni.',
+          a: 'Za samo osvežitev z airless barvanjem povprečno stanovanje običajno zaključimo v 1 do 2 delovnih dneh. Če projekt vključuje celovito kitanje in glajenje (več nanosov izravnalne mase, sušenje, strojno brušenje in nato barvanje), pa postopek običajno traja od 3 do 5 delovnih dni.',
         },
         {
           q: 'Kako poteka brezplačen ogled in ali je ponudba zavezujoča?',
-          a: 'Ogled na vašem objektu kjerkoli v Sloveniji je 100 % brezplačen in popolnoma nezavezujoč. Na ogledu natančno premerimo površine, ocenimo stanje sten (ravnost, vlago, morebitne razpoke) ter se posvetujemo z vami. Nato vam v roku 24–48 ur pripravimo natančen predračun brez skritih stroškov.',
+          a: 'Ogled na vašem objektu kjerkoli v Sloveniji je 100 % brezplačen in popolnoma nezavezujoč. Na ogledu natančno izmerimo površine, ocenimo stanje sten (ravnost, vlago, morebitne razpoke) ter se posvetujemo z vami. Nato vam v 24–48 urah pripravimo natančen predračun brez skritih stroškov.',
         },
         {
           q: 'Katere materiale in barve uporabljate?',
@@ -300,18 +300,18 @@ export const translations: Record<string, Translation> = {
       modalTitle: 'Zahtevajte brezplačen ogled in ponudbo',
       modalSubtitle:
         'Izpolnite spodnji obrazec ali nas pokličite. Z veseljem se vam oglasimo v najkrajšem možnem času.',
-      nameLabel: 'Ime in Priimek',
+      nameLabel: 'Ime in priimek',
       phoneLabel: 'Telefonska številka',
       serviceLabel: 'Želena storitev',
       areaLabel: 'Približna kvadratura (m²)',
       locationLabel: 'Lokacija objekta',
       messageLabel: 'Sporočilo / posebne želje',
-      submitButton: 'Pošlji povpraševanje',
+      submitButton: 'Pošljite povpraševanje',
       successMessage: 'Hvala! Vaše povpraševanje je bilo uspešno poslano.',
     },
     footer: {
       description:
-        'Premier izvajalec slikopleskarstva v Sloveniji. Kitanje, glajenje, airless barvanje in dekorativni nanosi za brezhibne površine.',
+        'Vrhunski izvajalec slikopleskarstva v Sloveniji. Kitanje, glajenje, airless barvanje in zaključna gradbena dela za brezhibne površine.',
       navTitle: 'NAVIGACIJA',
       contactTitle: 'KONTAKT',
       rights: '© 2026 DAST Slikopleskarstvo. Vse pravice pridržane.',
