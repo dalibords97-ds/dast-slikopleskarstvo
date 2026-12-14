@@ -93,7 +93,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                     </div>
                     <div className="min-w-0">
                       <div className="text-xs font-bold text-zinc-300 uppercase tracking-wider mb-1">
-                        E-pošta
+                        {seo.form.emailLabel}
                       </div>
                       <a
                         href="mailto:info@dast-finish.com"
@@ -174,7 +174,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         autoComplete="name"
                         value={name}
                         onChange={(e) => setName(e.target.value)}
-                        placeholder="npr. Marko Novak"
+                        placeholder={seo.form.namePlaceholder}
                         className="w-full min-h-[44px] bg-[#0A0A0A] border border-zinc-700 rounded-lg px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-400 focus:outline-none focus:border-[#D4AF37] transition-colors"
                       />
                     </div>
@@ -194,7 +194,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         autoComplete="tel"
                         value={tel}
                         onChange={(e) => setTel(e.target.value)}
-                        placeholder="+386 ..."
+                        placeholder={seo.form.phonePlaceholder}
                         className="w-full min-h-[44px] bg-[#0A0A0A] border border-zinc-700 rounded-lg px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-400 focus:outline-none focus:border-[#D4AF37] transition-colors"
                       />
                     </div>
@@ -205,7 +205,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                       htmlFor="contact-email"
                       className="block text-xs font-semibold text-zinc-200 uppercase tracking-wider mb-1.5"
                     >
-                      E-mail
+                      {seo.form.emailLabel}
                     </label>
                     <input
                       id="contact-email"
@@ -214,7 +214,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                       autoComplete="email"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      placeholder="ime.priimek@email.si"
+                      placeholder={seo.form.emailPlaceholder}
                       className="w-full min-h-[44px] bg-[#0A0A0A] border border-zinc-700 rounded-lg px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-400 focus:outline-none focus:border-[#D4AF37] transition-colors"
                     />
                   </div>
@@ -232,7 +232,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                       rows={2}
                       value={notes}
                       onChange={(e) => setNotes(e.target.value)}
-                      placeholder="Kratek opis del, kvadratura, lokacija..."
+                      placeholder={seo.form.contactNotesPlaceholder}
                       className="w-full bg-[#0A0A0A] border border-zinc-700 rounded-lg px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-400 focus:outline-none focus:border-[#D4AF37] transition-colors resize-none"
                     />
                   </div>

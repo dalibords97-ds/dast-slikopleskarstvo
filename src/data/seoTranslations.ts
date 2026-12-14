@@ -36,6 +36,27 @@ export interface SeoTranslation {
     areaSliderLabel: string;
     requestQuoteFor: string;
   };
+  form: {
+    emailLabel: string;
+    namePlaceholder: string;
+    phonePlaceholder: string;
+    emailPlaceholder: string;
+    areaPlaceholder: string;
+    locationPlaceholder: string;
+    notesPlaceholder: string;
+    contactNotesPlaceholder: string;
+    serviceOptions: {
+      airless: string;
+      kitanje: string;
+      prenova: string;
+      dekorativa: string;
+      drugo: string;
+    };
+    sendDirectWhatsApp: string;
+    sendAlsoWhatsApp: string;
+    successSubtext: string;
+    closeWindow: string;
+  };
 }
 
 export const seoTranslations: Record<SupportedLang, SeoTranslation> = {
@@ -101,7 +122,29 @@ export const seoTranslations: Record<SupportedLang, SeoTranslation> = {
       sendEmail: 'Pošlji e-pošto na info@dast-finish.com',
       closeModal: 'Zapri obrazec za povpraševanje',
       areaSliderLabel: 'Okvirna kvadratura sten in stropov v kvadratnih metrih',
-      requestQuoteFor: 'Pošlji povpraševanje za storitev',
+      requestQuoteFor: 'Pošljite povpraševanje za storitev',
+    },
+    form: {
+      emailLabel: 'E-pošta',
+      namePlaceholder: 'npr. Marko Novak',
+      phonePlaceholder: '+386 ...',
+      emailPlaceholder: 'ime.priimek@email.si',
+      areaPlaceholder: 'npr. 120',
+      locationPlaceholder: 'npr. Nova Gorica',
+      notesPlaceholder: 'Kratek opis stanja sten, želeni roki ...',
+      contactNotesPlaceholder: 'Kratek opis del, kvadratura, lokacija ...',
+      serviceOptions: {
+        airless: 'Airless barvanje',
+        kitanje: 'Kitanje in glajenje (Q1–Q4)',
+        prenova: 'Sanacija, zaščita in zaključna dela',
+        dekorativa: 'Suhomontažna dela (Knauf)',
+        drugo: 'Drugo',
+      },
+      sendDirectWhatsApp: 'Pošljite neposredno na WhatsApp',
+      sendAlsoWhatsApp: 'Pošljite še sporočilo na WhatsApp',
+      successSubtext:
+        'Naša ekipa vas bo kontaktirala za potrditev termina brezplačnega ogleda.',
+      closeWindow: 'Zapri okno',
     },
   },
 
@@ -167,7 +210,29 @@ export const seoTranslations: Record<SupportedLang, SeoTranslation> = {
       sendEmail: 'Pošalji e-poštu na info@dast-finish.com',
       closeModal: 'Zatvori formu za upit',
       areaSliderLabel: 'Okvirna kvadratura zidova i plafona u kvadratnim metrima',
-      requestQuoteFor: 'Pošalji upit za uslugu',
+      requestQuoteFor: 'Pošaljite upit za uslugu',
+    },
+    form: {
+      emailLabel: 'E-pošta',
+      namePlaceholder: 'npr. Marko Petrović',
+      phonePlaceholder: '+386 ...',
+      emailPlaceholder: 'ime.prezime@email.com',
+      areaPlaceholder: 'npr. 120',
+      locationPlaceholder: 'npr. Nova Gorica',
+      notesPlaceholder: 'Kratak opis stanja zidova, željeni rokovi...',
+      contactNotesPlaceholder: 'Kratak opis radova, kvadratura, lokacija...',
+      serviceOptions: {
+        airless: 'Airless farbanje',
+        kitanje: 'Gletovanje i ravnanje (Q1–Q4)',
+        prenova: 'Sanacija, zaštita i završni radovi',
+        dekorativa: 'Suvomontažni radovi (Knauf)',
+        drugo: 'Drugo',
+      },
+      sendDirectWhatsApp: 'Pošaljite direktno na WhatsApp',
+      sendAlsoWhatsApp: 'Pošaljite poruku i na WhatsApp',
+      successSubtext:
+        'Naš tim će vas uskoro kontaktirati radi potvrde termina besplatnog pregleda.',
+      closeWindow: 'Zatvori prozor',
     },
   },
 
@@ -235,6 +300,28 @@ export const seoTranslations: Record<SupportedLang, SeoTranslation> = {
       areaSliderLabel: 'Estimated wall and ceiling area in square meters',
       requestQuoteFor: 'Request a quote for service',
     },
+    form: {
+      emailLabel: 'Email',
+      namePlaceholder: 'e.g. John Smith',
+      phonePlaceholder: '+386 ...',
+      emailPlaceholder: 'name@example.com',
+      areaPlaceholder: 'e.g. 120',
+      locationPlaceholder: 'e.g. Ljubljana / Koper',
+      notesPlaceholder: 'Brief description of wall condition, preferred timeline...',
+      contactNotesPlaceholder: 'Brief project description, area (m²), location...',
+      serviceOptions: {
+        airless: 'Airless spray painting',
+        kitanje: 'Skim coating & smoothing (Q1–Q4)',
+        prenova: 'Remediation, protection & finishing',
+        dekorativa: 'Knauf drywall works',
+        drugo: 'Other',
+      },
+      sendDirectWhatsApp: 'Send directly via WhatsApp',
+      sendAlsoWhatsApp: 'Also send via WhatsApp',
+      successSubtext:
+        'Our team will contact you shortly to confirm your free on-site inspection.',
+      closeWindow: 'Close window',
+    },
   },
 
   de: {
@@ -301,6 +388,28 @@ export const seoTranslations: Record<SupportedLang, SeoTranslation> = {
       areaSliderLabel: 'Geschätzte Wand- und Deckenfläche in Quadratmetern',
       requestQuoteFor: 'Angebot anfordern für Leistung',
     },
+    form: {
+      emailLabel: 'E-Mail',
+      namePlaceholder: 'z. B. Max Mustermann',
+      phonePlaceholder: '+386 ...',
+      emailPlaceholder: 'name@beispiel.de',
+      areaPlaceholder: 'z. B. 120',
+      locationPlaceholder: 'z. B. Nova Gorica / Koper',
+      notesPlaceholder: 'Kurze Beschreibung der Wände, gewünschter Zeitraum ...',
+      contactNotesPlaceholder: 'Kurze Projektbeschreibung, Fläche (m²), Ort ...',
+      serviceOptions: {
+        airless: 'Airless-Farbspritzen',
+        kitanje: 'Spachteln und Glätten (Q1–Q4)',
+        prenova: 'Sanierung, Schutz & Ausbauarbeiten',
+        dekorativa: 'Knauf-Trockenbau',
+        drugo: 'Sonstiges',
+      },
+      sendDirectWhatsApp: 'Direkt per WhatsApp senden',
+      sendAlsoWhatsApp: 'Nachricht auch per WhatsApp senden',
+      successSubtext:
+        'Unser Team meldet sich in Kürze zur Terminbestätigung für Ihre kostenlose Besichtigung.',
+      closeWindow: 'Fenster schließen',
+    },
   },
 
   it: {
@@ -366,6 +475,28 @@ export const seoTranslations: Record<SupportedLang, SeoTranslation> = {
       closeModal: 'Chiudi la finestra di richiesta preventivo',
       areaSliderLabel: 'Superficie stimata di pareti e soffitti in metri quadrati',
       requestQuoteFor: 'Richiedi preventivo per il servizio',
+    },
+    form: {
+      emailLabel: 'E-mail',
+      namePlaceholder: 'es. Marco Rossi',
+      phonePlaceholder: '+386 ...',
+      emailPlaceholder: 'nome.cognome@email.it',
+      areaPlaceholder: 'es. 120',
+      locationPlaceholder: 'es. Nova Gorica / Capodistria',
+      notesPlaceholder: 'Breve descrizione delle pareti, tempistiche desiderate...',
+      contactNotesPlaceholder: 'Breve descrizione dei lavori, metratura, località...',
+      serviceOptions: {
+        airless: 'Tinteggiatura Airless',
+        kitanje: 'Stuccatura e rasatura (Q1–Q4)',
+        prenova: 'Risanamento, protezione e finiture',
+        dekorativa: 'Opere in cartongesso (Knauf)',
+        drugo: 'Altro',
+      },
+      sendDirectWhatsApp: 'Invia direttamente su WhatsApp',
+      sendAlsoWhatsApp: 'Invia il messaggio anche su WhatsApp',
+      successSubtext:
+        'Il nostro team ti contatterà a breve per confermare il sopralluogo gratuito.',
+      closeWindow: 'Chiudi finestra',
     },
   },
 };

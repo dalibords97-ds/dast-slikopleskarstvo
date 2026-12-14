@@ -126,7 +126,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                 {t.contact.successMessage}
               </h3>
               <p className="text-sm text-zinc-300 max-w-sm mx-auto">
-                Naša ekipa vas bo kontaktirala za potrditev termina brezplačnega ogleda.
+                {seo.form.successSubtext}
               </p>
               <div className="pt-4 flex flex-col gap-3">
                 <button
@@ -135,7 +135,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                   className="min-h-[44px] flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-3 px-6 rounded-lg text-sm transition-colors"
                 >
                   <MessageSquare className="w-4 h-4 fill-current" aria-hidden="true" />
-                  <span>Pošljite še sporočilo na WhatsApp</span>
+                  <span>{seo.form.sendAlsoWhatsApp}</span>
                 </button>
                 <button
                   type="button"
@@ -145,7 +145,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                   }}
                   className="min-h-[44px] text-xs text-zinc-300 hover:text-white py-2"
                 >
-                  Zapri okno
+                  {seo.form.closeWindow}
                 </button>
               </div>
             </div>
@@ -166,7 +166,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                   autoComplete="name"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  placeholder="npr. Marko Novak"
+                  placeholder={seo.form.namePlaceholder}
                   className="w-full min-h-[44px] bg-[#0A0A0A] border border-zinc-700 rounded-lg px-4 py-2.5 text-sm text-white placeholder:text-zinc-400 focus:outline-none focus:border-[#D4AF37] transition-colors"
                 />
               </div>
@@ -187,7 +187,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                     autoComplete="tel"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
-                    placeholder="+386 ..."
+                    placeholder={seo.form.phonePlaceholder}
                     className="w-full min-h-[44px] bg-[#0A0A0A] border border-zinc-700 rounded-lg px-4 py-2.5 text-sm text-white placeholder:text-zinc-400 focus:outline-none focus:border-[#D4AF37] transition-colors"
                   />
                 </div>
@@ -197,7 +197,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                     htmlFor="quote-email"
                     className="block text-xs font-semibold text-zinc-200 uppercase tracking-wider mb-1.5"
                   >
-                    E-mail
+                    {seo.form.emailLabel}
                   </label>
                   <input
                     id="quote-email"
@@ -206,7 +206,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                     autoComplete="email"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="ime.priimek@email.si"
+                    placeholder={seo.form.emailPlaceholder}
                     className="w-full min-h-[44px] bg-[#0A0A0A] border border-zinc-700 rounded-lg px-4 py-2.5 text-sm text-white placeholder:text-zinc-400 focus:outline-none focus:border-[#D4AF37] transition-colors"
                   />
                 </div>
@@ -226,13 +226,21 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                   onChange={(e) => setService(e.target.value)}
                   className="w-full min-h-[44px] bg-[#0A0A0A] border border-zinc-700 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-[#D4AF37] transition-colors"
                 >
-                  <option value="Airless barvanje">Airless barvanje</option>
-                  <option value="Kitanje in glajenje">Kitanje in glajenje (Q1–Q4)</option>
-                  <option value="Celovita prenova (kitanje + airless)">
-                    Celovita prenova sten (kitanje + airless)
+                  <option value={seo.form.serviceOptions.airless}>
+                    {seo.form.serviceOptions.airless}
                   </option>
-                  <option value="Dekorativne tehnike">Dekorativne stenske tehnike</option>
-                  <option value="Drugo">Drugo</option>
+                  <option value={seo.form.serviceOptions.kitanje}>
+                    {seo.form.serviceOptions.kitanje}
+                  </option>
+                  <option value={seo.form.serviceOptions.prenova}>
+                    {seo.form.serviceOptions.prenova}
+                  </option>
+                  <option value={seo.form.serviceOptions.dekorativa}>
+                    {seo.form.serviceOptions.dekorativa}
+                  </option>
+                  <option value={seo.form.serviceOptions.drugo}>
+                    {seo.form.serviceOptions.drugo}
+                  </option>
                 </select>
               </div>
 
@@ -250,7 +258,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                     type="number"
                     value={area}
                     onChange={(e) => setArea(e.target.value)}
-                    placeholder="npr. 120"
+                    placeholder={seo.form.areaPlaceholder}
                     className="w-full min-h-[44px] bg-[#0A0A0A] border border-zinc-700 rounded-lg px-4 py-2.5 text-sm text-white placeholder:text-zinc-400 focus:outline-none focus:border-[#D4AF37] transition-colors"
                   />
                 </div>
@@ -268,7 +276,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                     type="text"
                     value={location}
                     onChange={(e) => setLocation(e.target.value)}
-                    placeholder="npr. Nova Gorica"
+                    placeholder={seo.form.locationPlaceholder}
                     className="w-full min-h-[44px] bg-[#0A0A0A] border border-zinc-700 rounded-lg px-4 py-2.5 text-sm text-white placeholder:text-zinc-400 focus:outline-none focus:border-[#D4AF37] transition-colors"
                   />
                 </div>
@@ -287,7 +295,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                   rows={3}
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
-                  placeholder="Kratek opis stanja sten, želeni roki..."
+                  placeholder={seo.form.notesPlaceholder}
                   className="w-full bg-[#0A0A0A] border border-zinc-700 rounded-lg px-4 py-2.5 text-sm text-white placeholder:text-zinc-400 focus:outline-none focus:border-[#D4AF37] transition-colors resize-none"
                 />
               </div>
@@ -327,7 +335,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                   className="w-full min-h-[48px] flex items-center justify-center gap-2 border border-emerald-500/80 bg-emerald-950/30 hover:bg-emerald-900/40 text-emerald-300 font-semibold py-3 px-6 rounded-lg text-sm transition-all duration-200"
                 >
                   <MessageSquare className="w-4 h-4 fill-current" aria-hidden="true" />
-                  <span>Pošljite neposredno na WhatsApp</span>
+                  <span>{seo.form.sendDirectWhatsApp}</span>
                 </button>
               </div>
             </form>
