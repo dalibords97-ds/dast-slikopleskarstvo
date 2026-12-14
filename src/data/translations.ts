@@ -328,15 +328,15 @@ export const translations: Record<string, Translation> = {
       requestQuote: 'Zatražite ponudu',
     },
     hero: {
-      badge: 'SKD 43.350 · SLIKARSKI I ZAVRŠNI RADOVI',
-      titlePart1: 'Savremeno i precizno',
+      badge: 'SKD 43.350 · MOLERSKI I ZAVRŠNI RADOVI',
+      titlePart1: 'Savremeni i precizni',
       titlePart2: 'molerski radovi',
       titlePart3: 'za vaš dom',
       subtitle:
         'Specijalizovani za gletovanje, fino ravnanje i farbanje airless pumpama za besprekorne površine bez tragova valjka.',
       ctaPrimary: 'Zatražite besplatan pregled i ponudu',
       ctaSecondary: 'Naše usluge',
-      cleanliness: '100% Čistoća na gradilištu',
+      cleanliness: '100% čistoća na gradilištu',
       precision: 'Precizno izvođenje',
       deadlines: 'Poštovanje rokova',
     },
@@ -403,7 +403,7 @@ export const translations: Record<string, Translation> = {
         threeRoom: '3-sobni stan (150 m²)',
         house: 'Kuća (250 m²)',
       },
-      highCeilingsLabel: 'Objekat ima visoke plafone preko 2.80 m (+15% zbog skela / specifičnog pristupa)',
+      highCeilingsLabel: 'Objekat ima visoke plafone preko 2,80 m (+15% zbog skela / specifičnog pristupa)',
       estimateTitle: 'Procena investicije',
       estimateBadge: 'Informativno',
       estimateNote: '*Okviran iznos sa uključenim radom i osnovnim materijalom.',
@@ -419,7 +419,7 @@ export const translations: Record<string, Translation> = {
         'Temeljno čišćenje radnog prostora po završetku',
       ],
       ctaInspection: 'Zatražite besplatan pregled',
-      ctaWhatsapp: 'Pošalji ovaj izračun na WhatsApp',
+      ctaWhatsapp: 'Pošaljite ovaj proračun na WhatsApp',
     },
     difference: {
       tag: 'DAST RAZLIKA',
@@ -465,7 +465,7 @@ export const translations: Record<string, Translation> = {
       items: [
         {
           q: 'Koja je prednost Airless tehnologije u poređenju sa klasičnim valjkom?',
-          a: 'Airless sistem raspršuje boju pod visokim pritiskom bez vazduha, stvarajući savršeno gladak, homogeni mikro-sloj. Na zidu nema tragova valjka, linija, kapljica ili neravnina. Nanos je znatno brži, a boja dugotrajnija i otpornija na pranje.',
+          a: 'Airless sistem raspršuje boju pod visokim pritiskom bez vazduha, stvarajući savršeno gladak, homogeni mikrosloj. Na zidu nema tragova valjka, linija, kapljica ili neravnina. Nanos je znatno brži, a boja dugotrajnija i otpornija na pranje.',
         },
         {
           q: 'Da li moramo sami da zaštitimo nameštaj, prozore i podove?',
@@ -481,7 +481,7 @@ export const translations: Record<string, Translation> = {
         },
         {
           q: 'Kako funkcioniše besplatan pregled i da li je ponuda obavezujuća?',
-          a: 'Pregled vašeg objekta u Sloveniji je 100% besplatan i potpuno neobavezujući. Precizno merimo površine, ocenjujemo stanje zidova i savetujemo vas. Zatim u roku od 24–48h dobijate detaljan predračun bez skrivenih troškova.',
+          a: 'Pregled vašeg objekta u Sloveniji je 100% besplatan i potpuno neobavezujući. Precizno merimo površine, ocenjujemo stanje zidova i savetujemo vas. Zatim u roku od 24–48 h dobijate detaljan predračun bez skrivenih troškova.',
         },
         {
           q: 'Koje materijale i boje koristite?',
@@ -503,7 +503,7 @@ export const translations: Record<string, Translation> = {
       modalTitle: 'Zatražite besplatan pregled i ponudu',
       modalSubtitle:
         'Popunite formular ispod ili nas pozovite. Sa zadovoljstvom ćemo vam odgovoriti u najkraćem roku.',
-      nameLabel: 'Ime i Prezime',
+      nameLabel: 'Ime i prezime',
       phoneLabel: 'Broj telefona',
       serviceLabel: 'Željena usluga',
       areaLabel: 'Približna kvadratura (m²)',
@@ -514,7 +514,7 @@ export const translations: Record<string, Translation> = {
     },
     footer: {
       description:
-        'Premier izvođač molersko-farbarskih radova u Sloveniji. Gletovanje, ravnanje, airless farbanje i dekorativni nanosi.',
+        'Vrhunski izvođač molersko-farbarskih i završnih radova u Sloveniji. Gletovanje, ravnanje, airless farbanje i Knauf.',
       navTitle: 'NAVIGACIJA',
       contactTitle: 'KONTAKT',
       rights: '© 2026 DAST. Sva prava zadržana.',
@@ -692,7 +692,7 @@ export const translations: Record<string, Translation> = {
         },
       ],
       boxTitle: 'Have a specific question about your project?',
-      boxSubtitle: 'Call us or send a message, we are always glad to advise.',
+      boxSubtitle: 'Call us or send a message — we are always glad to advise.',
       boxCta: 'Ask a question',
     },
     contact: {
@@ -734,15 +734,15 @@ export const translations: Record<string, Translation> = {
       requestQuote: 'Angebot anfordern',
     },
     hero: {
-      badge: 'SKD 43.350 · MALER & ANSTRICHER',
-      titlePart1: 'Modern und präzise',
+      badge: 'SKD 43.350 · MALER- & ANSTREICHERARBEITEN',
+      titlePart1: 'Moderne und präzise',
       titlePart2: 'Malerarbeiten',
       titlePart3: 'für Ihr Zuhause',
       subtitle:
-        'Spezialisiert auf Spachteln, Glätten und Airless-Farbspritzen für makellose streifenfreie Oberflächen.',
+        'Spezialisiert auf Spachteln, Glätten und Airless-Farbspritzen für makellose, streifenfreie Oberflächen.',
       ctaPrimary: 'Kostenlose Besichtigung & Angebot',
       ctaSecondary: 'Unsere Leistungen',
-      cleanliness: '100% Baustellensauberkeit',
+      cleanliness: '100 % Baustellensauberkeit',
       precision: 'Präzise Ausführung',
       deadlines: 'Termintreue',
     },
@@ -809,7 +809,7 @@ export const translations: Record<string, Translation> = {
         threeRoom: '3-Zimmer (150 m²)',
         house: 'Haus (250 m²)',
       },
-      highCeilingsLabel: 'Objekt hat hohe Decken über 2.80 m (+15% wegen Gerüstaufwand)',
+      highCeilingsLabel: 'Objekt hat hohe Decken über 2,80 m (+15 % wegen Gerüstaufwand)',
       estimateTitle: 'Investitionsschätzung',
       estimateBadge: 'Informativ',
       estimateNote: '*Geschätzter Betrag inkl. Facharbeit und Grundmaterial.',
@@ -819,16 +819,16 @@ export const translations: Record<string, Translation> = {
       daysMany: 'Arbeitstage',
       includedTitle: 'Immer inklusive:',
       includedItems: [
-        '100% Abdeckung von Böden, Fenstern und Türen',
+        '100 % Abdeckung von Böden, Fenstern und Türen',
         'Staubfreies Schleifen mit HEPA-Absaugung',
-        'Hochwertige hochdeckende waschbeständige Farben',
+        'Hochwertige, hochdeckende und waschbeständige Farben',
         'Gründliche Endreinigung der Baustelle',
       ],
       ctaInspection: 'Kostenlose Besichtigung anfordern',
       ctaWhatsapp: 'Diese Berechnung per WhatsApp senden',
     },
     difference: {
-      tag: 'DAST DIFFERENCE',
+      tag: 'DER DAST-UNTERSCHIED',
       titlePart1: 'Warum wir? Weil wir Wände nicht nur streichen — ',
       titleHighlight: 'wir vollenden sie.',
       subtitle:
@@ -879,15 +879,15 @@ export const translations: Record<string, Translation> = {
         },
         {
           q: 'Wie viel Staub entsteht beim Spachteln und Schleifen?',
-          a: 'Wir nutzen Profi-Schleifmaschinen mit Direktabsaugung an Industrie-Entstaubern mit HEPA-Filtern. Über 95% des Staubs werden direkt an der Wand abgesaugt.',
+          a: 'Wir nutzen Profi-Schleifmaschinen mit Direktabsaugung an Industrie-Entstaubern mit HEPA-Filtern. Über 95 % des Staubs werden direkt an der Wand abgesaugt.',
         },
         {
-          q: 'Wie lange dauert ein durchschnittliches Projekt (z.B. 80–100 m²)?',
+          q: 'Wie lange dauert ein durchschnittliches Projekt (z. B. 80–100 m²)?',
           a: 'Für reine Airless-Anstriche ist eine Wohnung meist in 1 bis 2 Werktagen fertig. Bei vollflächigem Glätten und Spachteln rechnen wir mit 3 bis 5 Werktagen.',
         },
         {
           q: 'Ist die Vor-Ort-Besichtigung kostenlos und unverbindlich?',
-          a: 'Ja, unsere Besichtigung in Slowenien und das detaillierte Angebot sind 100% kostenfrei und völlig unverbindlich.',
+          a: 'Ja, unsere Besichtigung in Slowenien und das detaillierte Angebot sind 100 % kostenfrei und völlig unverbindlich.',
         },
         {
           q: 'Welche Materialien und Farben verwenden Sie?',
@@ -1012,7 +1012,7 @@ export const translations: Record<string, Translation> = {
         threeRoom: 'Trilocale (150 m²)',
         house: 'Casa (250 m²)',
       },
-      highCeilingsLabel: 'Soffitti alti superiori a 2.80 m (+15% per allestimento ponteggi)',
+      highCeilingsLabel: 'Soffitti alti superiori a 2,80 m (+15% per allestimento ponteggi)',
       estimateTitle: 'Stima investimento',
       estimateBadge: 'Indicativo',
       estimateNote: '*Importo stimato con manodopera specializzata e materiali inclusi.',
@@ -1031,7 +1031,7 @@ export const translations: Record<string, Translation> = {
       ctaWhatsapp: 'Invia questa stima su WhatsApp',
     },
     difference: {
-      tag: 'DAST DIFFERENCE',
+      tag: 'LA DIFFERENZA DAST',
       titlePart1: 'Perché scegliere noi? Non ci limitiamo a tinteggiare — ',
       titleHighlight: 'perfezioniamo le tue pareti.',
       subtitle:
@@ -1112,7 +1112,7 @@ export const translations: Record<string, Translation> = {
       modalTitle: 'Richiedi sopralluogo e preventivo gratuito',
       modalSubtitle:
         'Compila il modulo o contattaci direttamente su WhatsApp o telefono.',
-      nameLabel: 'Nome e Cognome',
+      nameLabel: 'Nome e cognome',
       phoneLabel: 'Numero di telefono',
       serviceLabel: 'Servizio richiesto',
       areaLabel: 'Superficie stimata (m²)',
